@@ -1,0 +1,6 @@
+{
+  "name": "PLATHONIC — Roblox Fisch Companion",
+  "description": "Free, source-grounded AI guide and verified database for Roblox Fisch covering rods, fish, baits, enchantments, locations, quests, and step-by-step walkthroughs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

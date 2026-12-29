@@ -1,0 +1,51 @@
+{
+  "lastRunAt": "2026-12-29T12:04:30.898Z",
+  "mode": "on-demand (no hidden background daemon)",
+  "sources": {
+    "fischFandom": {
+      "status": "ok",
+      "articlesCount": 3046,
+      "pagesCount": 46825,
+      "lastRecentChangeTs": "2026-12-29T00:20:18Z",
+      "newArticlesBatch": [],
+      "checkedAt": "2026-12-29T12:04:30.898Z"
+    },
+    "robloxGame": {
+      "status": "ok",
+      "name": "Fisch🎄[✨MERRYLIGHT]",
+      "updated": "2026-12-26T16:58:06.073Z",
+      "playing": 189232,
+      "visits": 5445372061,
+      "changed": false,
+      "checkedAt": "2026-12-29T12:04:30.898Z"
+    },
+    "robloxGroup": {
+      "status": "ok",
+      "name": "Fisching",
+      "memberCount": 6482185,
+      "checkedAt": "2026-12-29T12:04:30.898Z"
+    },
+    "trelloLegacy": {
+      "status": "ok",
+      "name": "Fisch Trello Wiki",
+      "dateLastActivity": "2025-01-21T03:59:03.933Z",
+      "outdated": true,
+      "checkedAt": "2026-12-29T12:04:30.898Z"
+    },
+    "discordMain": {
+      "status": "ok",
+      "guildName": "Fisch",
+      "members": 2213566,
+      "online": 356911,
+      "checkedAt": "2026-12-29T12:04:30.898Z"
+    }
+  },
+  "flaggedVandalism": [],
+  "summary": {
+    "newArticlesFound": 0,
+    "modifiedTracked": 0,
+    "unchangedSkipped": 2,
+    "sourcesSucceeded": 5,
+    "sourcesFailed": 0
+  }
+}

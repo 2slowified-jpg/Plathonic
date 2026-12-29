@@ -1,0 +1,181 @@
+{
+  "ranAt": "2026-12-29T12:08:19.746Z",
+  "totalSkins": 343,
+  "uniqueWikiTitlesQueried": 255,
+  "fetchedBatches": 17,
+  "failedBatches": 0,
+  "deletionCandidates": 6,
+  "beforeVerification": {
+    "Partial": 266,
+    "Verified": 77
+  },
+  "afterVerification": {
+    "Partial": 265,
+    "Verified": 78
+  },
+  "afterVerificationStatus": {
+    "Partially verified": 163,
+    "Unverified": 91,
+    "Historical or unavailable": 8,
+    "Verified": 74,
+    "Conflicting information": 7
+  },
+  "afterAvailability": {
+    "Verify Live": 230,
+    "Unobtainable / Retired": 8,
+    "Crate / Shop": 40,
+    "Limited / Event": 55,
+    "Code / Promo": 10
+  },
+  "upgradedToVerified": 1,
+  "flaggedConflicting": 7,
+  "flaggedHistorical": 0,
+  "keptPartial": 156,
+  "unverifiedCount": 91,
+  "enrichedObtain": 15,
+  "enrichedEvent": 0,
+  "enrichedAppearance": 0,
+  "enrichedBoatStats": 0,
+  "sampleEnriched": [
+    {
+      "name": "Angler's Raft",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Quests from any Angler",
+      "releaseOrEvent": "Quest Reward"
+    },
+    {
+      "name": "Anniversary Popper",
+      "category": "Bobber",
+      "status": "Verified",
+      "obtainment": "toss a event fish into the cake",
+      "releaseOrEvent": "2nd Anniversary"
+    },
+    {
+      "name": "Banana Boat",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Code, Limited (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Code · Limited"
+    },
+    {
+      "name": "Cake Cruiser",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Toss a limited fish into the cake",
+      "releaseOrEvent": "2nd Anniversary"
+    },
+    {
+      "name": "Coffin (Bobber)",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "From the witch",
+      "releaseOrEvent": "FischFright 3"
+    },
+    {
+      "name": "Cruciful",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited"
+    },
+    {
+      "name": "Cupcake",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "from lighting the candles",
+      "releaseOrEvent": "2nd Anniversary"
+    },
+    {
+      "name": "Dutchman’s Spirit",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited"
+    },
+    {
+      "name": "Evil Hammy",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited, Shop (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited · Shop"
+    },
+    {
+      "name": "Floppinator",
+      "category": "Rod Skin",
+      "status": "Partially verified",
+      "obtainment": "Mastery",
+      "releaseOrEvent": "Unlisted"
+    },
+    {
+      "name": "Ghosdeeri",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited"
+    },
+    {
+      "name": "Ghostly Conch",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Use 50 Conception Conch",
+      "releaseOrEvent": "Unlisted"
+    },
+    {
+      "name": "Golden Present",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "from opening a golden present",
+      "releaseOrEvent": "Fischmas 3"
+    },
+    {
+      "name": "Hot Cocoa (Bobber)",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Fischmas 3 daily login.",
+      "releaseOrEvent": "Fischmas 3"
+    },
+    {
+      "name": "Hydro-Skiff",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Quest Reward (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Quest Reward"
+    },
+    {
+      "name": "Idol Crest",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Quest Reward (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Quest Reward"
+    },
+    {
+      "name": "Little Sei Whale",
+      "category": "Boat",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited"
+    },
+    {
+      "name": "Nanatama",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Shop (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Shop"
+    },
+    {
+      "name": "Nervous Hammy",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Limited, Shop (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Limited · Shop"
+    },
+    {
+      "name": "Northstar",
+      "category": "Bobber",
+      "status": "Partially verified",
+      "obtainment": "Wiki-tagged: Quest Reward (exact unlock steps incomplete on Fisch Wiki — verify live in-game)",
+      "releaseOrEvent": "Fischmas 3"
+    }
+  ]
+}
